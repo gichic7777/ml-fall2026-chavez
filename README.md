@@ -1,8 +1,8 @@
 # ml-fall2026-chavez
 #Using mchine learning for predicting home sales prices #University of Oklahoma 
 #This repository hosts code used to complete requirements for my Fundamentals of Machine Learning Course.
-#There are no datasets stored here. Instead, the call for the datasets is built into the notebook to import directly from the Kaggle website and #the Federal Reserve.
+#There are no datasets stored here. Instead, the call for the datasets is built into the notebook to import directly from the Kaggle website and the Federal Reserve.
 #Two datasets were used:  Ames, Iowa Housing Dataset created by Dean De Cook, and the Federal Reserve Mortgage Interest Rates.
-#Each cell must be run in sequence, from top to bottom.
+#Each section must be run in sequence, from top to bottom.
 #The entire housing dataset (all variables and all rows) was used for the machine learning modeling, cleaned and tuned.
 #Models evaluated were Ridge Regression as the baseline and compared to two Ensemble Algorithms:  Random Forest and Gradient Boosting. 
