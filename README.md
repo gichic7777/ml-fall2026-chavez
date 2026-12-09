@@ -9,6 +9,6 @@
 
 #The Research Questions were:  
 1) Are Machine Learning Tools effective in predicting actual home sales prices? Yes, they are very effective, but there is still much room for improvement. All three were able to predict home sales prices, with gradient boosting having the best overall scores.
-2) 
+   
 3) Does the effectiveness of the tool vary by the current mortgage rates? The models showed no effect due to the FRED 30 yr. mortgage rates.
 
