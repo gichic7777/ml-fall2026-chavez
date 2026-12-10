@@ -1,6 +1,11 @@
 # ml-fall2026-chavez
 #Using machine learning for predicting home sales prices #University of Oklahoma 
+
 #This repository hosts code used to complete requirements for my Fundamentals of Machine Learning Course.
+Library Versions used to run the code were:
+scikit-learn version: 1.6.1
+PyTorch version: 2.14.1+cpu
+
 #There are no datasets stored here. Instead, the call for the datasets is built into the notebook to import directly from the Kaggle website and the Federal Reserve.
 #Two datasets were used:  Ames, Iowa Housing Dataset created by Dean De Cook, and the Federal Reserve Mortgage Interest Rates.
 #Each section must be run in sequence, from top to bottom.
